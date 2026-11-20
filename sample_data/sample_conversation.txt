@@ -1,0 +1,8 @@
+Session ID: DEMO-0001
+[2025-01-31 10:32:05] BOT: Hello, I am the LVPEI assistant. What is troubling your eye today?
+[2025-01-31 10:32:20] PATIENT: my left eye is red and itchy since yesterday
+[2025-01-31 10:32:31] BOT: Is the redness getting better or worse?
+[2025-01-31 10:32:45] PATIENT: worse
+[2025-01-31 10:32:52] BOT: Does bright light bother your eye?
+[2025-01-31 10:33:10] PATIENT: yes a lot, it hurts
+[2025-01-31 10:33:15] BOT: Please visit the facility today. A nurse will call you shortly.

@@ -1,0 +1,7 @@
+session_id,turn,speaker,message,timestamp,reply_to
+DEMO-0002,1,bot,How can I help you?,2025-02-01 09:00:00,
+DEMO-0002,2,patient,my eye feels gritty,2025-02-01 09:00:12,1
+DEMO-0002,3,bot,Is there any pain?,2025-02-01 09:00:20,2
+DEMO-0002,4,patient,no pain,2025-02-01 09:00:31,3
+DEMO-0003,1,bot,How can I help you?,2025-02-02 14:10:00,
+DEMO-0003,2,patient,vision is blurry,2025-02-02 14:10:09,1
